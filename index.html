@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HIVTS | Advanced Automation, Lightning Protection & Cloud Infrastructure</title>
+    <meta name="description" content="Engineering high-performance smart homes/offices, industrial lightning protection systems, and secure self-hosted cloud environments.">
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#f0f7ff',
+                            100: '#e0effe',
+                            600: '#0284c7',
+                            700: '#0369a1',
+                            900: '#0c4a6e',
+                        },
+                        accent: {
+                            500: '#f59e0b',
+                            600: '#d97706',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html { scroll-behavior: smooth; }
+        .gradient-bg {
+            background: linear-gradient(135deg, #0c4a6e 0%, #0369a1 50%, #0284c7 100%);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans antialiased">
+
+    <!-- Navigation Header -->
+    <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-gray-100 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <div class="flex items-center space-x-3">
+                <!-- Simple Geometric Icon representing Automation, Shield & Cloud -->
+                <div class="w-10 h-10 gradient-bg rounded-xl flex items-center justify-center text-white font-bold text-xl shadow-md shadow-brand-600/20">
+                    H
+                </div>
+                <div>
+                    <span class="text-2xl font-black tracking-tight text-brand-900">HI<span class="text-brand-600">VTS</span></span>
+                    <p class="text-[10px] text-gray-400 uppercase tracking-widest font-bold -mt-1">Engineering Solutions</p>
+                </div>
+            </div>
+            
+            <nav class="hidden md:flex space-x-8 text-sm font-semibold text-gray-600">
+                <a href="#about" class="hover:text-brand-600 transition-colors">About Us</a>
+                <a href="#automation" class="hover:text-brand-600 transition-colors">Smart Automation</a>
+                <a href="#lightning" class="hover:text-brand-600 transition-colors">Lightning Protection</a>
+                <a href="#cloud" class="hover:text-brand-600 transition-colors">Cloud & Web</a>
+            </nav>
+
+            <div class="flex items-center space-x-4">
+                <a href="https://vaidiktechsolutions.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center px-5 h-11 text-sm font-bold tracking-wide text-white bg-brand-600 rounded-xl hover:bg-brand-700 transition-all shadow-md shadow-brand-600/10 hover:shadow-lg transform hover:-translate-y-0.5">
+                    Shop Products
+                    <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative gradient-bg text-white overflow-hidden py-24 lg:py-32">
+        <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#fff_1px,transparent_1px)] [background-size:16px_16px]"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="max-w-3xl">
+                <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-bold tracking-wider uppercase bg-white/10 text-brand-100 mb-6 border border-white/20">
+                    Industrial & Home Engineering
+                </span>
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-none mb-6">
+                    Engineering the Future of <span class="text-accent-500">Smart, Secure</span>, & Connected Infrastructure.
+                </h1>
+                <p class="text-lg sm:text-xl text-brand-100 mb-10 leading-relaxed font-light">
+                    We bridge the gap between heavy hardware protection and intelligent software ecosystems. From robust physical lightning safety to micro-engineered IoT automation and sovereign cloud deployments.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="#automation" class="px-6 py-3.5 bg-white text-brand-900 font-bold rounded-xl shadow-lg hover:bg-brand-50 transition-all text-sm">
+                        Explore Our Services
+                    </a>
+                    <a href="#about" class="px-6 py-3.5 bg-transparent border border-white/30 text-white font-bold rounded-xl hover:bg-white/5 transition-all text-sm">
+                        Learn About HIVTS
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-5">
+                    <span class="text-xs font-bold tracking-wider uppercase text-brand-600 block mb-2">Core Philosophy</span>
+                    <h2 class="text-3xl font-black tracking-tight text-brand-900 sm:text-4xl mb-6">
+                        Architecting Resilient Physical & Digital Ecosystems
+                    </h2>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                        At HIVTS, we treat engineering as a holistic discipline. Modern infrastructure cannot rely on isolated systems. Security requires physical mitigation against external atmospheric threats, intelligence demands granular spatial automation, and sustainability relies on local, sovereign data control.
+                    </p>
+                    <p class="text-gray-600 leading-relaxed">
+                        We specialize in designing custom-tailored integrations that transform standard commercial, industrial, or residential spaces into hardened, high-efficiency smart architectures.
+                    </p>
+                </div>
+                <div class="lg:col-span-7 grid sm:grid-cols-2 gap-6">
+                    <div class="p-6 bg-gray-50 rounded-2xl border border-gray-100">
+                        <div class="w-12 h-12 rounded-xl bg-brand-100 text-brand-600 flex items-center justify-center font-bold text-lg mb-4">01</div>
+                        <h3 class="text-lg font-bold text-brand-900 mb-2">Hardware-Level Customization</h3>
+                        <p class="text-sm text-gray-500 leading-relaxed">We develop firmware and configure raw microcontrollers (ESPs, Raspberry Pi gateways) to ensure optimized, local execution without third-party dependencies.</p>
+                    </div>
+                    <div class="p-6 bg-gray-50 rounded-2xl border border-gray-100">
+                        <div class="w-12 h-12 rounded-xl bg-brand-100 text-brand-600 flex items-center justify-center font-bold text-lg mb-4">02</div>
+                        <h3 class="text-lg font-bold text-brand-900 mb-2">Heavy-Duty Protection</h3>
+                        <p class="text-sm text-gray-500 leading-relaxed">Our lightning protection architectures implement state-of-the-art ESE technologies and optimized earth networking for flawless dissipation.</p>
+                    </div>
+                    <div class="p-6 bg-gray-50 rounded-2xl border border-gray-100">
+                        <div class="w-12 h-12 rounded-xl bg-brand-100 text-brand-600 flex items-center justify-center font-bold text-lg mb-4">03</div>
+                        <h3 class="text-lg font-bold text-brand-900 mb-2">Data Sovereignty</h3>
+                        <p class="text-sm text-gray-500 leading-relaxed">By hosting private, self-hosted web platforms and enterprise CRMs, we ensure your internal corporate metrics remain strictly confidential.</p>
+                    </div>
+                    <div class="p-6 bg-gray-50 rounded-2xl border border-gray-100">
+                        <div class="w-12 h-12 rounded-xl bg-brand-100 text-brand-600 flex items-center justify-center font-bold text-lg mb-4">04</div>
+                        <h3 class="text-lg font-bold text-brand-900 mb-2">Enterprise E-Commerce</h3>
+                        <p class="text-sm text-gray-500 leading-relaxed">All physical fulfillment and product provisioning are safely handled via our dedicated channel partner, Vaidik Tech Solutions.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 1: Smart Home & Office Automation -->
+    <section id="automation" class="py-20 bg-gray-50 border-t border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mb-16">
+                <span class="text-xs font-bold tracking-wider uppercase text-brand-600 block mb-2">The Brain</span>
+                <h2 class="text-3xl font-black tracking-tight text-brand-900 sm:text-4xl mb-4">
+                    Smart Space Automation & Custom Electronics
+                </h2>
+                <p class="text-gray-600 text-lg">
+                    We transition regular commercial hubs and private residences into hyper-aware smart environments, utilizing resilient microcontrollers and centralized high-performance edge servers.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md transition-shadow">
+                    <div class="w-12 h-12 bg-blue-50 text-blue-600 rounded-xl flex items-center justify-center mb-6">
+                        <!-- Custom SVG Icon for IoT Microchips -->
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 5h10a2 2 0 012 2v10a2 2 0 01-2 2H7a2 2 0 01-2-2V7a2 2 0 012-2z"/></svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-brand-900 mb-3">Custom ESP Microcontrollers</h3>
+                    <p class="text-sm text-gray-600 leading-relaxed mb-4">
+                        Leveraging high-reliability ESP32 and ESP8266 system-on-chips to write low-latency firmware executing native automation commands directly at the node level.
+                    </p>
+                    <ul class="text-xs text-gray-500 space-y-2 border-t border-gray-100 pt-4">
+                        <li class="flex items-center"><span class="w-1.5 h-1.5 bg-brand-600 rounded-full mr-2"></span>Local Flash & Zero Cloud Lag</li>
+                        <li class="flex items-center"><span class="w-1.5 h-1.5 bg-brand-600 rounded-full mr-2"></span>Custom-Engineered Relays & Optocouplers</li>
+                    </ul>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md transition-shadow">
+                    <div class="w-12 h-12 bg-indigo-50 text-indigo-600 rounded-xl flex items-center justify-center mb-6">
+                        <!-- Custom SVG Icon for Gateways -->
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/></svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-brand-900 mb-3">Raspberry Pi Edge Gateways</h3>
+                    <p class="text-sm text-gray-600 leading-relaxed mb-4">
+                        Deploying localized computation clusters using high-tier Raspberry Pi hardware to coordinate building sensor telemetry arrays, database logs, and physical execution rules.
+                    </p>
+                    <ul class="text-xs text-gray-500 space-y-2 border-t border-gray-100 pt-4">
+                        <li class="flex items-center"><span class="w-1.5 h-1.5 bg-brand-600 rounded-full mr-2"></span>Hardened Linux Server Kernels</li>
+                        <li class="flex items-center"><span class="w-1.5 h-1.5 bg-brand-600 rounded-full mr-2"></span>Localized Database & Rule Engines</li>
+                    </ul>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md transition-shadow">
+                    <div class="w-12 h-12 bg-amber-50 text-amber-600 rounded-xl flex items-center justify-center mb-6">
+                        <!-- Custom SVG Icon for Actuators/Motors -->
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-brand-900 mb-3">Heavy Mechanical Integration</h3>
+                    <p class="text-sm text-gray-600 leading-relaxed mb-4">
+                        Interfacing electronic control systems with high-torque mechanical loads, electric motors, shutter actuators, and high-amperage industrial power switching networks.
+                    </p>
+                    <ul class="text-xs text-gray-500 space-y-2 border-t border-gray-100 pt-4">
+                        <li class="flex items-center"><span class="w-1.5 h-1.5 bg-brand-600 rounded-full mr-2"></span>Pneumatic & Motorized Control Isolation</li>
+                        <li class="flex items-center"><span class="w-1.5 h-1.5 bg-brand-600 rounded-full mr-2"></span>Fail-Safe Physical Override Topologies</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: Industrial Lightning Protection Systems -->
+    <section id="lightning" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between mb-16">
+                <div class="max-w-3xl">
+                    <span class="text-xs font-bold tracking-wider uppercase text-brand-600 block mb-2">The Shield</span>
+                    <h2 class="text-3xl font-black tracking-tight text-brand-900 sm:text-4xl mb-4">
+                        Advanced Lightning Protection & Earthing Engineering
+                    </h2>
+                    <p class="text-gray-600 text-lg">
+                        Mitigating high-voltage atmospheric discharges through robust dissipation infrastructure. We secure sensitive industrial facilities and residential complexes from direct lightning hazards.
+                    </p>
+                </div>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-12 items-start">
+                <div class="space-y-8">
+                    <!-- Detail Block 1 -->
+                    <div class="flex space-x-4">
+                        <div class="flex-shrink-0 w-10 h-10 bg-amber-50 rounded-lg flex items-center justify-center text-amber-600">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-bold text-brand-900 mb-1">ESE & Conventional Arresters</h3>
+                            <p class="text-sm text-gray-600 leading-relaxed">
+                                Calculation-backed installation of Early Streamer Emission (ESE) arresters offering expansive protection radii alongside robust, standard conventional multi-point striking rods.
+                            </p>
+                        </div>
+                    </div>
+                    <!-- Detail Block 2 -->
+                    <div class="flex space-x-4">
+                        <div class="flex-shrink-0 w-10 h-10 bg-amber-50 rounded-lg flex items-center justify-center text-amber-600">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4m0 5c0 2.21-3.582 4-8 4s-8-1.79-8-4"/></svg>
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-bold text-brand-900 mb-1">High-Conductivity Earthing Electrodes</h3>
+                            <p class="text-sm text-gray-600 leading-relaxed">
+                                Chemical earthing networks deploying deeply laid, corrosion-resistant copper-bonded rods and dual-pipe electrodes encapsulated in rich moisture-retaining grounding compounds.
+                            </p>
+                        </div>
+                    </div>
+                    <!-- Detail Block 3 -->
+                    <div class="flex space-x-4">
+                        <div class="flex-shrink-0 w-10 h-10 bg-amber-50 rounded-lg flex items-center justify-center text-amber-600">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-bold text-brand-900 mb-1">Industrial Grade Pit Covers</h3>
+                            <p class="text-sm text-gray-600 leading-relaxed">
+                                Long-lasting, high load-bearing custom maintenance enclosures configured from structural Fiber Reinforced Plastic (FRP) and structural heavy ABS configurations for seamless inspection access.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Technical Specification Table Block -->
+                <div class="bg-gray-50 border border-gray-100 rounded-2xl p-6 sm:p-8">
+                    <h3 class="text-lg font-bold text-brand-900 mb-4 flex items-center">
+                        <span class="w-2 h-4 bg-brand-600 rounded mr-2 inline-block"></span>
+                        Infrastructure Protection Matrix
+                    </h3>
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-left text-sm">
+                            <thead>
+                                <tr class="border-b border-gray-200 text-gray-400 font-medium">
+                                    <th class="pb-3 font-semibold">System Parameter</th>
+                                    <th class="pb-3 font-semibold text-right">Standard Value</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-gray-100 text-gray-600 font-mono text-xs">
+                                <tr>
+                                    <td class="py-3 font-sans">Earth Resistance Threshold</td>
+                                    <td class="py-3 text-right text-brand-700 font-bold">&lt; 1.0 Ohm</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-3 font-sans">ESE Impulse Discharge Rating</td>
+                                    <td class="py-3 text-right text-brand-700 font-bold">100 kA (10/350 µs)</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-3 font-sans">Pit Cover Material Strength</td>
+                                    <td class="py-3 text-right text-brand-700 font-bold">Up to 5+ Metric Tons</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-3 font-sans">Electrode Coating Layer</td>
+                                    <td class="py-3 text-right text-brand-700 font-bold">&ge; 250 Microns Copper</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="mt-6 p-4 bg-brand-50 border border-brand-100 rounded-xl text-xs text-brand-900 leading-relaxed">
+                        <strong>Engineering Note:</strong> All installations strictly match standard IEC 62305 and National Building Code guidelines to safeguard sophisticated interconnected electronic panels.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Self-Hosted Cloud & Development Services -->
+    <section id="cloud" class="py-20 bg-gray-50 border-t border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mb-16">
+                <span class="text-xs font-bold tracking-wider uppercase text-brand-600 block mb-2">The Cloud</span>
+                <h2 class="text-3xl font-black tracking-tight text-brand-900 sm:text-4xl mb-4">
+                    Sovereign Web Systems & Custom Applications
+                </h2>
+                <p class="text-gray-600 text-lg">
+                    Reclaim complete ownership over your operational data pipelines. We build custom front-ends and host highly secure, containerized private platforms that bypass typical licensing structures.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Feature 1 -->
+                <div class="bg-white p-6 rounded-2xl border border-gray-100 flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-lg font-bold text-brand-900 mb-2">Tailored Web Infrastructures</h3>
+                        <p class="text-sm text-gray-600 leading-relaxed">
+                            Engineered static and decoupled dynamic web frameworks Optimized explicitly for immediate response rates and deep localized search parameters.
+                        </p>
+                    </div>
+                    <span class="text-xs font-bold text-brand-600 tracking-wider uppercase mt-6 block">HTML5 / Node.js / React</span>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="bg-white p-6 rounded-2xl border border-gray-100 flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-lg font-bold text-brand-900 mb-2">Sovereign CRM Installations</h3>
+                        <p class="text-sm text-gray-600 leading-relaxed">
+                            Deploying isolated client resource databases entirely within your company's network loop, completely safe from corporate data harvesting operations.
+                        </p>
+                    </div>
+                    <span class="text-xs font-bold text-brand-600 tracking-wider uppercase mt-6 block">Encrypted / Local Backups</span>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="bg-white p-6 rounded-2xl border border-gray-100 flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-lg font-bold text-brand-900 mb-2">Private Smart Home Server Apps</h3>
+                        <p class="text-sm text-gray-600 leading-relaxed">
+                            Building personalized user-interface application dashboards that query your home or manufacturing floor arrays without leaving your private local firewall.
+                        </p>
+                    </div>
+                    <span class="text-xs font-bold text-brand-600 tracking-wider uppercase mt-6 block">Secure MQTT / WebSockets</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Redirect Block -->
+    <footer class="bg-brand-900 text-white pt-16 pb-12 border-t border-brand-700">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-12 gap-8 pb-12 border-b border-white/10">
+                <div class="md:col-span-5">
+                    <span class="text-xl font-black tracking-tight text-white">HI<span class="text-brand-600">VTS</span></span>
+                    <p class="text-xs text-brand-100/70 mt-4 max-w-sm leading-relaxed">
+                        A dedicated engineering hub building intelligent, physical-to-digital systems. For individual standard component procurement and retail, check out our companion portal.
+                    </p>
+                </div>
+                
+                <div class="md:col-span-4 md:col-start-9 flex flex-col justify-center">
+                    <div class="bg-white/5 border border-white/10 rounded-2xl p-6">
+                        <h4 class="text-sm font-bold text-white mb-2">Looking for Procurement?</h4>
+                        <p class="text-xs text-brand-100/60 leading-relaxed mb-4">
+                            Purchase earthing products, microcontrollers, and automation devices at our primary digital storefront.
+                        </p>
+                        <a href="https://vaidiktechsolutions.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center text-xs font-bold text-accent-500 hover:text-white transition-colors">
+                            Visit Vaidik Tech Solutions &rarr;
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-brand-100/50">
+                <p>&copy; 2026 HIVTS Engineering. All rights reserved.</p>
+                <p class="mt-4 sm:mt-0 font-light">Engineered for extreme reliability and data sovereignty.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
